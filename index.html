@@ -26,25 +26,24 @@
 <style>
 /* ===== Tokens ===== */
 :root{
-  --bg:#f4f3ee;--card:#fff;--ink:#0d0f1a;--muted:#5e6172;--line:#14172a;
-  --blue:#2340ff;--orange:#ff5a1f;--soft:#e3e4f7;
-  --green:#00853f;--yellow:#f5c400;--red:#d7262e;
-  --display:"Bahnschrift","DIN Alternate","Arial Narrow",sans-serif;
-  --cond:"Bahnschrift Condensed","Bahnschrift SemiCondensed","Arial Narrow",var(--display);
-  --body:"Segoe UI Variable Text","Segoe UI","Helvetica Neue",sans-serif;
-  --mono:"Cascadia Code","Cascadia Mono",Consolas,ui-monospace,monospace;
-  --r:14px;--sh:0 1px 0 rgba(20,23,42,.04),0 10px 30px -12px rgba(20,23,42,.18);
-  --ease:cubic-bezier(.2,.8,.2,1);--gutter:clamp(20px,4vw,48px);
+--bg:#f4f3ee;--card:#fff;--ink:#0d0f1a;--muted:#5e6172;--line:#14172a;
+--blue:#2340ff;--orange:#ff5a1f;--soft:#e3e4f7;
+--green:#00853f;--yellow:#f5c400;--red:#d7262e;
+--display:"Bahnschrift","DIN Alternate","Arial Narrow",sans-serif;
+--cond:"Bahnschrift Condensed","Bahnschrift SemiCondensed","Arial Narrow",var(--display);
+--body:"Segoe UI Variable Text","Segoe UI","Helvetica Neue",sans-serif;
+--mono:"Cascadia Code","Cascadia Mono",Consolas,ui-monospace,monospace;
+--r:14px;--sh:0 1px 0 rgba(20,23,42,.04),0 10px 30px -12px rgba(20,23,42,.18);
+--ease:cubic-bezier(.2,.8,.2,1);--gutter:clamp(20px,4vw,48px);
 }
-
 /* ===== Base ===== */
 *{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth}
 body{color:var(--ink);font-family:var(--body);line-height:1.5;overflow-x:clip;
-  background-color:var(--bg);background-image:radial-gradient(rgba(13,15,26,.09) 1px,transparent 1.2px);background-size:18px 18px}
+background-color:var(--bg);background-image:radial-gradient(rgba(13,15,26,.09) 1px,transparent 1.2px);background-size:18px 18px}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:999;opacity:.05;mix-blend-mode:multiply;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 a{color:inherit}
 body[data-lang="fr"] [lang="en"],body[data-lang="en"] [lang="fr"]{display:none!important}
 ::selection{background:var(--orange);color:#fff}
@@ -54,12 +53,11 @@ body[data-lang="fr"] [lang="en"],body[data-lang="en"] [lang="fr"]{display:none!i
 .flag{height:6px;display:flex}.flag i{flex:1}
 .flag i:nth-child(1){background:var(--green)}.flag i:nth-child(2){background:var(--yellow)}.flag i:nth-child(3){background:var(--red)}
 .prog{position:fixed;top:0;left:0;height:4px;width:0;z-index:50;background:linear-gradient(90deg,var(--green),var(--yellow),var(--red));transition:width .1s linear}
-
 /* ===== Barre ===== */
 .bar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:16px;
-  margin:0 calc(-1 * var(--gutter));padding:16px var(--gutter);border-bottom:2px solid var(--line);
-  background:rgba(244,243,238,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
-  font-family:var(--mono);font-size:12.5px}
+margin:0 calc(-1 * var(--gutter));padding:16px var(--gutter);border-bottom:2px solid var(--line);
+background:rgba(244,243,238,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+font-family:var(--mono);font-size:12.5px}
 .bar .live{display:flex;align-items:center;gap:8px;min-width:0}
 .bar .live>span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .bar .live i{flex-shrink:0;width:9px;height:9px;border-radius:50%;background:var(--orange);animation:blink 1.6s infinite}
@@ -73,7 +71,6 @@ body[data-lang="fr"] [lang="en"],body[data-lang="en"] [lang="fr"]{display:none!i
 .lang{display:flex;border:2px solid var(--line);border-radius:999px;overflow:hidden}
 .lang button{font:inherit;font-size:12px;font-weight:700;border:0;background:var(--card);padding:6px 12px;cursor:pointer;transition:background .2s,color .2s}
 .lang button.on{background:var(--ink);color:#fff}
-
 /* ===== Hero ===== */
 .hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);border-bottom:2px solid var(--line)}
 .hero-l{position:relative;padding:56px 40px 36px 0;border-right:2px solid var(--line)}
@@ -81,14 +78,14 @@ body[data-lang="fr"] [lang="en"],body[data-lang="en"] [lang="fr"]{display:none!i
 .idx{font-family:var(--mono);font-size:12px;color:var(--blue);letter-spacing:.1em}
 .name-row{display:flex;align-items:flex-end;gap:26px;margin:16px 0 24px;flex-wrap:wrap}
 h1{font-family:var(--cond);font-weight:700;font-size:clamp(84px,14vw,196px);line-height:.8;letter-spacing:-.02em;text-transform:uppercase;
-  background:linear-gradient(100deg,var(--ink) 0 45%,#3a3f6b);-webkit-background-clip:text;background-clip:text;color:transparent}
+background:linear-gradient(100deg,var(--ink) 0 45%,#3a3f6b);-webkit-background-clip:text;background-clip:text;color:transparent}
 h1 span{display:block}
 h1 .o{background:linear-gradient(100deg,var(--orange),#ff8a3d 50%,var(--blue));background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
-  text-shadow:7px 7px 0 rgba(35,64,255,.16);animation:sheen 8s ease-in-out infinite alternate}
+text-shadow:7px 7px 0 rgba(35,64,255,.16);animation:sheen 8s ease-in-out infinite alternate}
 @keyframes sheen{to{background-position:100% 0}}
 .photo{position:relative;flex-shrink:0;width:clamp(110px,13vw,150px);aspect-ratio:1;margin-bottom:8px;overflow:hidden;
-  border:2px solid var(--line);border-radius:50%;background:linear-gradient(135deg,var(--blue),#6a7bff);
-  transform:rotate(-4deg);box-shadow:0 0 0 6px var(--bg),0 0 0 8px var(--line),10px 10px 0 8px var(--orange);transition:transform .4s var(--ease)}
+border:2px solid var(--line);border-radius:50%;background:linear-gradient(135deg,var(--blue),#6a7bff);
+transform:rotate(-4deg);box-shadow:0 0 0 6px var(--bg),0 0 0 8px var(--line),10px 10px 0 8px var(--orange);transition:transform .4s var(--ease)}
 .photo:hover{transform:rotate(0) scale(1.04)}
 .photo img{width:100%;height:100%;object-fit:cover;display:block}
 .photo .mono{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#fff;font-family:var(--display);font-weight:700;font-size:52px;letter-spacing:-.04em}
@@ -99,20 +96,19 @@ h1 .o{background:linear-gradient(100deg,var(--orange),#ff8a3d 50%,var(--blue));b
 .meta-grid div:hover{color:var(--blue)}
 .meta-grid small{display:block;font-family:var(--mono);font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em;margin-bottom:2px}
 .hero-l>*,.hero-r{opacity:0;animation:up .9s var(--ease) forwards}
+.hero-l>*:nth-child(1){animation-delay:.05s}
 .hero-l>*:nth-child(2){animation-delay:.15s}
 .hero-l>*:nth-child(3){animation-delay:.3s}
 .hero-l>*:nth-child(4){animation-delay:.42s}
-.hero-l>*:nth-child(1){animation-delay:.05s}
 .hero-r{animation-delay:.5s}
 @keyframes up{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
-
 /* ===== Labo main ===== */
 .hero-r{padding:40px 0 30px 40px;display:flex;flex-direction:column}
 .lab-h{display:flex;justify-content:space-between;gap:12px;font-family:var(--mono);font-size:12px;text-transform:uppercase;letter-spacing:.1em}
 .lab-h>span:last-child{color:var(--muted)}
 .lab{position:relative;flex:1;min-height:300px;margin-top:14px;display:flex;align-items:center;justify-content:center;overflow:hidden;
-  border:2px solid rgba(20,23,42,.85);border-radius:4px;box-shadow:8px 8px 0 var(--ink);background-color:#fbfbff;
-  background-image:linear-gradient(var(--soft) 1px,transparent 1px),linear-gradient(90deg,var(--soft) 1px,transparent 1px);background-size:24px 24px}
+border:2px solid rgba(20,23,42,.85);border-radius:4px;box-shadow:8px 8px 0 var(--ink);background-color:#fbfbff;
+background-image:linear-gradient(var(--soft) 1px,transparent 1px),linear-gradient(90deg,var(--soft) 1px,transparent 1px);background-size:24px 24px}
 .lab::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 55%,rgba(35,64,255,.10),transparent 60%);pointer-events:none}
 .lab .scan{position:absolute;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--orange),transparent);opacity:.55;animation:scan 3.2s ease-in-out infinite;pointer-events:none}
 @keyframes scan{0%,100%{top:12%}50%{top:86%}}
@@ -132,20 +128,18 @@ h1 .o{background:linear-gradient(100deg,var(--orange),#ff8a3d 50%,var(--blue));b
 .presets button:hover{background:var(--orange);transform:translateY(-2px)}
 .readout{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:center;margin-top:14px}
 .big{font-size:48px;line-height:1;width:68px;height:68px;display:flex;align-items:center;justify-content:center;background:var(--card);
-  border:2px solid var(--line);border-radius:50%;box-shadow:4px 4px 0 var(--orange);transition:transform .3s var(--ease)}
+border:2px solid var(--line);border-radius:50%;box-shadow:4px 4px 0 var(--orange);transition:transform .3s var(--ease)}
 .readout:hover .big{transform:rotate(-8deg) scale(1.06)}
 .big.pop{animation:bigpop .35s var(--ease)}
 @keyframes bigpop{40%{transform:scale(1.18) rotate(-6deg)}}
 .readout code{display:block;font-family:var(--mono);font-size:12.5px;color:var(--muted)}
 .readout b{font-family:var(--display);font-size:26px;text-transform:uppercase}
-
 /* ===== Bandeau ===== */
 .marq{position:relative;z-index:2;overflow:hidden;margin:26px calc(-1 * var(--gutter) - 30px);transform:rotate(-1.4deg);
-  border:2px solid var(--line);box-shadow:0 7px 0 var(--orange);background:linear-gradient(90deg,var(--blue),#4257ff 50%,var(--blue));color:#fff}
+border:2px solid var(--line);box-shadow:0 7px 0 var(--orange);background:linear-gradient(90deg,var(--blue),#4257ff 50%,var(--blue));color:#fff}
 .marq div{display:flex;gap:40px;width:max-content;padding:12px 0;white-space:nowrap;font-family:var(--cond);font-size:28px;letter-spacing:.04em;text-transform:uppercase;animation:mq 30s linear infinite}
 .marq span::after{content:"✦";margin-left:40px;color:var(--orange)}
 @keyframes mq{to{transform:translateX(-50%)}}
-
 /* ===== Sections ===== */
 .sec{display:grid;grid-template-columns:220px minmax(0,1fr);border-bottom:2px solid var(--line)}
 .sec-l{position:sticky;top:70px;align-self:start;padding:36px 24px 36px 0}
@@ -153,7 +147,6 @@ h1 .o{background:linear-gradient(100deg,var(--orange),#ff8a3d 50%,var(--blue));b
 .sec-l h2{position:relative;padding-bottom:14px;font-family:var(--cond);font-size:44px;line-height:.9;text-transform:uppercase}
 .sec-l h2::after{content:"";position:absolute;left:0;bottom:0;width:42px;height:6px;border-radius:4px;background:var(--orange)}
 .sec-r{min-width:0;padding:36px 0 36px 36px;border-left:2px solid var(--line)}
-
 /* ===== Olympiade ===== */
 .olymp{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
 .steps{border:2px solid var(--line);border-radius:4px;overflow:hidden;background:var(--card);box-shadow:7px 7px 0 var(--ink)}
@@ -170,7 +163,7 @@ h1 .o{background:linear-gradient(100deg,var(--orange),#ff8a3d 50%,var(--blue));b
 .stat b{display:block;font-family:var(--cond);font-size:40px;line-height:1;color:var(--blue)}
 .stat small{font-size:12.5px;color:var(--muted)}
 .ticket{position:relative;padding:22px;background:var(--card);border:2px solid var(--line);border-radius:10px;
-  box-shadow:8px 8px 0 var(--blue),var(--sh);transform:rotate(1.5deg);transition:transform .3s}
+box-shadow:8px 8px 0 var(--blue),var(--sh);transform:rotate(1.5deg);transition:transform .3s}
 .ticket:hover{transform:rotate(0) translateY(-4px)}
 .ticket::before,.ticket::after{content:"";position:absolute;top:60%;width:22px;height:22px;border-radius:50%;background:var(--bg);border:2px solid var(--line)}
 .ticket::before{left:-13px;clip-path:inset(0 0 0 50%)}
@@ -184,7 +177,6 @@ h1 .o{background:linear-gradient(100deg,var(--orange),#ff8a3d 50%,var(--blue));b
 .route-l{display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted)}
 .perf{border-top:2px dashed #c9cad2;margin:18px -22px 14px}
 .stamp{position:absolute;right:14px;bottom:-16px;padding:5px 10px;background:var(--orange);border:2px solid var(--line);border-radius:3px;font-family:var(--mono);font-size:11px;font-weight:700;transform:rotate(-6deg)}
-
 /* ===== Projets ===== */
 .p{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding-bottom:32px;margin-bottom:32px;border-bottom:2px dashed #c9cad2}
 .p:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
@@ -206,7 +198,6 @@ code.i{font-family:var(--mono);font-size:.86em;background:var(--soft);padding:1p
 .term .ok{color:#6cf09a;font-weight:700}.term .dim{color:#8b8fa8}
 .term button{font:inherit;font-size:11.5px;padding:2px 8px;border:1.5px solid var(--line);border-radius:6px;background:var(--orange);cursor:pointer}
 .term button:hover{background:var(--blue);color:#fff}
-
 /* jeu */
 .game{align-self:start;padding:20px;background:var(--card);border:2px solid var(--line);border-radius:8px;box-shadow:8px 8px 0 var(--orange),var(--sh)}
 .game-top{display:flex;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}
@@ -230,7 +221,6 @@ code.i{font-family:var(--mono);font-size:.86em;background:var(--soft);padding:1p
 .slider{margin-top:12px;font-family:var(--mono);font-size:12px;color:var(--muted)}
 .slider input{width:100%;accent-color:var(--orange)}
 .fine{margin-top:6px;font-size:12.5px;color:var(--muted)}
-
 /* MLIA */
 .caps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-self:start}
 .legend{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:14px;font-family:var(--mono);font-size:11.5px;color:var(--muted)}
@@ -244,14 +234,12 @@ code.i{font-family:var(--mono);font-size:.86em;background:var(--soft);padding:1p
 .st.ok{background:#0a8a3a}.st.wip{background:var(--orange)}.st.plan{background:var(--card)}
 .road{height:10px;margin:6px 0 8px;overflow:hidden;border:2px solid var(--line);border-radius:999px;background:var(--bg)}
 .road i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),var(--orange))}
-
 /* Python-learning */
 .ex{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:6px;align-self:start}
 .ex div{padding:7px 9px;font-family:var(--mono);font-size:11.5px;overflow-wrap:anywhere;background:var(--card);border:1.5px solid rgba(20,23,42,.25);border-radius:4px;transition:background .15s,transform .15s}
 .ex div span{display:block;font-family:var(--body);font-size:11.5px;color:var(--muted)}
 .ex div:hover{background:var(--orange);transform:rotate(-1.5deg)}
 .ex div:hover span{color:var(--ink)}
-
 /* autres projets */
 .more{margin-top:8px}
 .more h4{margin-bottom:14px;font-family:var(--mono);font-size:11.5px;text-transform:uppercase;letter-spacing:.1em;color:var(--blue)}
@@ -261,7 +249,6 @@ a.mini:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--orange)}
 .mini b{display:block;margin-top:4px;font-family:var(--cond);font-size:26px;line-height:1;text-transform:uppercase;overflow-wrap:anywhere}
 .mini small{font-family:var(--mono);font-size:10.5px;color:var(--orange)}
 .mini p{margin-top:8px;font-size:14px;color:var(--muted)}
-
 /* ===== Outils ===== */
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:hidden;border:2px solid var(--line);border-radius:6px;box-shadow:7px 7px 0 var(--ink)}
 .sk{padding:20px;background:var(--card)}
@@ -272,7 +259,6 @@ a.mini:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--orange)}
 .sk li{padding:7px 0;border-top:1px solid #dcdde3;font-size:15px;transition:padding .2s,color .2s}
 .sk li:first-child{border-top:0}
 .sk li:hover{padding-left:8px;color:var(--blue)}
-
 /* ===== Contact ===== */
 .contact{position:relative;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end;padding:56px 0 24px}
 .contact h2{font-family:var(--cond);font-size:clamp(84px,13vw,180px);line-height:.8;letter-spacing:-.03em;text-transform:uppercase}
@@ -280,7 +266,7 @@ a.mini:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--orange)}
 .contact h2>span:last-child{background:none;color:var(--blue);text-shadow:7px 7px 0 rgba(255,90,31,.22)}
 .cl{position:relative;z-index:0}
 .cl a{position:relative;overflow:hidden;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 12px;
-  padding:16px 8px 16px 0;text-decoration:none;border-bottom:2px solid var(--line);font-family:var(--cond);font-size:28px;transition:padding .2s,color .2s}
+padding:16px 8px 16px 0;text-decoration:none;border-bottom:2px solid var(--line);font-family:var(--cond);font-size:28px;transition:padding .2s,color .2s}
 .cl a:first-child{border-top:2px solid var(--line)}
 .cl a::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--ink);transform:translateY(101%);transition:transform .3s var(--ease)}
 .cl a:hover{color:#fff;padding-left:14px}
@@ -288,64 +274,60 @@ a.mini:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--orange)}
 .cl a small{font-family:var(--mono);font-size:12px;color:var(--muted);transition:transform .2s}
 .cl a:hover small{color:var(--yellow);transform:translateX(4px)}
 .foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin:24px 0 32px;padding-top:16px;border-top:2px solid var(--line);font-family:var(--mono);font-size:11.5px;color:var(--muted)}
-
 /* ===== Apparition au scroll (seulement si JS actif) ===== */
 .js .rv{opacity:0;transform:translateY(36px) scale(.985);filter:blur(6px);transition:opacity .8s var(--ease),transform .8s var(--ease),filter .8s var(--ease)}
 .js .rv.in{opacity:1;transform:none;filter:none}
-
 /* ===== Tablette & téléphone ===== */
 @media (max-width:860px){
-  body::after{display:none}
-  .hero,.sec,.contact,.p,.olymp,.skills,.minis,.caps,.meta-grid{grid-template-columns:minmax(0,1fr)}
-  .bar{flex-wrap:wrap;row-gap:8px}
-  .bar nav{gap:14px}
-  .hero-l{padding:36px 0 28px;border-right:0;border-bottom:2px solid var(--line)}
-  .hero-l::before{display:none}
-  .hero-r{padding:28px 0}
-  h1{font-size:clamp(60px,20vw,120px)}
-  .lab{min-height:320px}
-  .marq{margin-left:-30px;margin-right:-30px}
-  .marq div{font-size:22px}
-  .sec-l{position:static;padding:28px 0 20px;border-bottom:2px solid var(--line)}
-  .sec-l .idx{font-size:60px}
-  .sec-l h2{font-size:38px}
-  .sec-r{padding:28px 0;border-left:0}
-  .step{grid-template-columns:84px minmax(0,1fr)}
-  .step .y{font-size:30px;padding:14px 12px}
-  .route b{font-size:44px}
-  .ticket{transform:none}
-  .p h3{font-size:clamp(30px,9vw,44px)}
-  .sk+.sk{border-left:0;border-top:2px solid var(--line)}
-  .contact{padding-top:40px}
-  .contact h2{font-size:clamp(56px,17vw,124px)}
-  .cl a{font-size:24px}
+body::after{display:none}
+.hero,.sec,.contact,.p,.olymp,.skills,.minis,.caps,.meta-grid{grid-template-columns:minmax(0,1fr)}
+.bar{flex-wrap:wrap;row-gap:8px}
+.bar nav{gap:14px}
+.hero-l{padding:36px 0 28px;border-right:0;border-bottom:2px solid var(--line)}
+.hero-l::before{display:none}
+.hero-r{padding:28px 0}
+h1{font-size:clamp(60px,20vw,120px)}
+.lab{min-height:320px}
+.marq{margin-left:-30px;margin-right:-30px}
+.marq div{font-size:22px}
+.sec-l{position:static;padding:28px 0 20px;border-bottom:2px solid var(--line)}
+.sec-l .idx{font-size:60px}
+.sec-l h2{font-size:38px}
+.sec-r{padding:28px 0;border-left:0}
+.step{grid-template-columns:84px minmax(0,1fr)}
+.step .y{font-size:30px;padding:14px 12px}
+.route b{font-size:44px}
+.ticket{transform:none}
+.p h3{font-size:clamp(30px,9vw,44px)}
+.sk+.sk{border-left:0;border-top:2px solid var(--line)}
+.contact{padding-top:40px}
+.contact h2{font-size:clamp(56px,17vw,124px)}
+.cl a{font-size:24px}
 }
 @media (max-width:560px){
-  .bar .live{display:none}
-  .bar{justify-content:space-between}
-  .lab-h{flex-direction:column;gap:2px}
-  .game{padding:16px}
-  .hand{font-size:50px;height:62px}
+.bar .live{display:none}
+.bar{justify-content:space-between}
+.lab-h{flex-direction:column;gap:2px}
+.game{padding:16px}
+.hand{font-size:50px;height:62px}
 }
-
 /* ===== Mouvement réduit ===== */
 @media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *,*::before,*::after{animation:none!important;transition:none!important}
-  .hero-l>*,.hero-r,.js .rv{opacity:1!important;transform:none!important;filter:none!important}
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+.hero-l>*,.hero-r,.js .rv{opacity:1!important;transform:none!important;filter:none!important}
 }
-
 /* ===== Impression ===== */
 @media print{
-  @page{size:A4;margin:12mm}
-  body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  body::after,.prog,.lab .scan,.bar nav,.lang,.term button,.btns,.slider{display:none}
-  .bar{position:static;backdrop-filter:none}
-  .sec-l{position:static}
-  .hero-l>*,.hero-r,.js .rv{opacity:1;transform:none;filter:none;animation:none}
-  .marq{transform:none;margin:0}.marq div{animation:none}
-  .ticket{transform:none}
-  .sec,.p{break-inside:avoid}
+@page{size:A4;margin:12mm}
+body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body::after,.prog,.lab .scan,.bar nav,.lang,.term button,.btns,.slider{display:none}
+.bar{position:static;backdrop-filter:none}
+.sec-l{position:static}
+.hero-l>*,.hero-r,.js .rv{opacity:1;transform:none;filter:none;animation:none}
+.marq{transform:none;margin:0}.marq div{animation:none}
+.ticket{transform:none}
+.sec,.p{break-inside:avoid}
 }
 </style>
 </head>
@@ -353,133 +335,402 @@ a.mini:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--orange)}
 <div class="prog" id="prog"></div>
 <div class="flag"><i></i><i></i><i></i></div>
 <div class="wrap">
-  <div class="bar">
-    <span class="live"><i></i><span lang="fr">diopttt678-lab · en route pour l'IOAI 2027</span><span lang="en">diopttt678-lab · building for IOAI 2027</span></span>
-    <div class="bar-r">
-      <nav>
-        <a href="#ioai">IOAI</a>
-        <a href="#work"><span lang="fr">Projets</span><span lang="en">Work</span></a>
-        <a href="#skills"><span lang="fr">Outils</span><span lang="en">Skills</span></a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="lang" role="group" aria-label="Langue / Language">
-        <button data-l="fr" class="on" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button>
-      </div>
-    </div>
-  </div>
+<div class="bar">
+<span class="live"><i></i><span lang="fr">diopttt678-lab · en route pour l'IOAI 2027</span><span lang="en">diopttt678-lab · building for IOAI 2027</span></span>
+<div class="bar-r">
+<nav>
+<a href="#ioai">IOAI</a>
+<a href="#work"><span lang="fr">Projets</span><span lang="en">Work</span></a>
+<a href="#skills"><span lang="fr">Outils</span><span lang="en">Skills</span></a>
+<a href="#contact">Contact</a>
+</nav>
+<div class="lang" role="group" aria-label="Langue / Language">
+<button data-l="fr" class="on" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button>
+</div>
+</div>
+</div>
+<header class="hero">
+<div class="hero-l">
+<span class="idx">[00] PORTFOLIO · 2026</span>
+<div class="name-row">
+<h1><span>Talla</span><span class="o">Diop</span></h1>
+<div class="photo"><img id="pic" src="photo.jpg" width="400" height="400" alt="Talla Diop" decoding="async" fetchpriority="high"><span class="mono" id="mono" hidden aria-hidden="true">TD</span></div>
+</div>
+<p class="role">
+<span lang="fr">Futur <b>ingénieur en IA</b>. J'apprends aux ordinateurs à voir les mains, une petite étape à la fois.</span>
+<span lang="en">Aspiring <b>AI engineer</b>, teaching computers to see hands, one small step at a time.</span>
+</p>
+<div class="meta-grid">
+<div><small><span lang="fr">Lycée</span><span lang="en">School</span></small>1ère S2, LYNAQE Kaffrine</div>
+<div><small><span lang="fr">Pays</span><span lang="en">Country</span></small><span lang="fr">Sénégal 🇸🇳</span><span lang="en">Senegal 🇸🇳</span></div>
+<div><small><span lang="fr">Langues</span><span lang="en">Speaks</span></small><span lang="fr">Français · Anglais · Wolof</span><span lang="en">French · English · Wolof</span></div>
+</div>
+</div>
+<div class="hero-r">
+<div class="lab-h"><span lang="fr">Labo main</span><span lang="en">Hand lab</span><span><span lang="fr">clique sur les doigts</span><span lang="en">click the fingers</span></span></div>
+<div class="lab">
+<span class="corner c1"></span><span class="scan"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+<span class="det" id="det" aria-hidden="true">MAIN · FEUILLE</span>
+<svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid meet" id="handsvg" role="group" aria-label="Main interactive / Interactive hand"></svg>
+<div class="presets">
+<button data-g="pierre" aria-label="Pierre">✊</button><button data-g="feuille" aria-label="Feuille">✋</button><button data-g="ciseaux" aria-label="Ciseaux">✌️</button>
+</div>
+</div>
+<div class="readout" aria-live="polite" aria-atomic="true">
+<div class="big" id="emo" aria-hidden="true">✋</div>
+<div><code id="rule">4 doigts levés → feuille</code><b id="gname">Feuille</b></div>
+</div>
+</div>
+</header>
+<div class="marq" aria-hidden="true"><div>
+<span>Python</span><span>Computer vision</span><span>MediaPipe</span><span>OpenCV</span><span>Machine learning</span><span>NLP</span><span lang="fr">Éthique de l'IA</span><span lang="en">AI ethics</span><span>Test first</span>
+<span>Python</span><span>Computer vision</span><span>MediaPipe</span><span>OpenCV</span><span>Machine learning</span><span>NLP</span><span lang="fr">Éthique de l'IA</span><span lang="en">AI ethics</span><span>Test first</span>
+</div></div>
 
-  <header class="hero">
-    <div class="hero-l">
-      <span class="idx">[00] PORTFOLIO · 2026</span>
-      <div class="name-row">
-        <h1><span>Talla</span><span class="o">Diop</span></h1>
-        <div class="photo"><img id="pic" src="photo.jpg" width="400" height="400" alt="Talla Diop" decoding="async" fetchpriority="high"><span class="mono" id="mono" hidden aria-hidden="true">TD</span></div>
-      </div>
-      <p class="role">
-        <span lang="fr">Futur <b>ingénieur en IA</b>. J'apprends aux ordinateurs à voir les mains, une petite étape à la fois.</span>
-        <span lang="en">Aspiring <b>AI engineer</b>, teaching computers to see hands, one small step at a time.</span>
-      </p>
-      <div class="meta-grid">
-        <div><small><span lang="fr">Lycée</span><span lang="en">School</span></small>1ère S2, LYNAQE Kaffrine</div>
-        <div><small><span lang="fr">Pays</span><span lang="en">Country</span></small><span lang="fr">Sénégal 🇸🇳</span><span lang="en">Senegal 🇸🇳</span></div>
-        <div><small><span lang="fr">Langues</span><span lang="en">Speaks</span></small><span lang="fr">Français · Anglais · Wolof</span><span lang="en">French · English · Wolof</span></div>
-      </div>
-    </div>
+<!-- IOAI -->
+<section class="sec" id="ioai">
+<div class="sec-l"><span class="idx">[01]</span><h2><span lang="fr">L'Olym&shy;piade</span><span lang="en">The<br>Olympiad</span></h2></div>
+<div class="sec-r rv">
+<div class="olymp">
+<div class="steps">
+<div class="step">
+<div class="y">2026<small><span lang="fr">AVANT</span><span lang="en">BEFORE</span></small></div>
+<div><h4><span lang="fr">Sélectionné</span><span lang="en">Selected</span></h4>
+<span lang="fr">Membre de l'équipe nationale du Sénégal, accompagné par les mentors de <a href="https://www.linkedin.com/company/galsen-ai/">GalsenAI</a>.</span>
+<span lang="en">Picked for Senegal's national team, mentored by <a href="https://www.linkedin.com/company/galsen-ai/">GalsenAI</a>.</span></div>
+</div>
+<div class="step">
+<div class="y">2026<small>2–8 AOÛT · AUG</small></div>
+<div><h4>Astana, Kazakhstan</h4>
+<span lang="fr">J'ai représenté le Sénégal à l'<a href="https://www.linkedin.com/feed/update/urn:li:activity:7494485218037501952/">IOAI 2026</a>. Pas de podium, mais beaucoup appris.</span>
+<span lang="en">Represented Senegal at <a href="https://www.linkedin.com/feed/update/urn:li:activity:7494485218037501952/">IOAI 2026</a>. No podium, a lot learned.</span>
+<div class="stats">
+<div class="stat"><b>400+</b><small><span lang="fr">candidats</span><span lang="en">contestants</span></small></div>
+<div class="stat"><b>100+</b><small><span lang="fr">pays</span><span lang="en">countries</span></small></div>
+</div>
+</div>
+</div>
+<div class="step now">
+<div class="y">2027<small><span lang="fr">PROCHAIN</span><span lang="en">NEXT</span></small></div>
+<div><h4>Singapour · Singapore</h4>
+<span lang="fr">Comprendre vraiment le ML, le NLP et la vision par ordinateur, sans apprendre par cœur. Écrire le test avant le code.</span>
+<span lang="en">Really understand ML, NLP and computer vision instead of memorising them. Write the test before the code.</span></div>
+</div>
+</div>
+<aside class="ticket">
+<small><span lang="fr">Carte d'embarquement · Olympiade internationale d'IA</span><span lang="en">Boarding pass · International Olympiad in AI</span></small>
+<div class="route"><b>AST</b><span class="pl"></span><b>SIN</b></div>
+<div class="route-l"><span>Astana 2026</span><span>Singapore 2027</span></div>
+<div class="perf"></div>
+<p lang="fr">J'ai concouru à Astana avec l'équipe du Sénégal, sans podium. Singapour, c'est pour finir ce que j'ai commencé.</p>
+<p lang="en">I competed in Astana with Team Senegal and didn't make the podium. Singapore is about finishing what I started.</p>
+<span class="stamp"><span lang="fr">OBJECTIF · IOAI 2027</span><span lang="en">GOAL · IOAI 2027</span></span>
+</aside>
+</div>
+</div>
+</section>
 
-    <div class="hero-r">
-      <div class="lab-h"><span lang="fr">Labo main</span><span lang="en">Hand lab</span><span><span lang="fr">clique sur les doigts</span><span lang="en">click the fingers</span></span></div>
-      <div class="lab">
-        <span class="corner c1"></span><span class="scan"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
-        <span class="det" id="det" aria-hidden="true">MAIN · FEUILLE</span>
-        <svg viewBox="0 0 240 300" preserveAspectRatio="xMidYMid meet" id="handsvg" role="group" aria-label="Main interactive / Interactive hand"></svg>
-        <div class="presets">
-          <button data-g="pierre" aria-label="Pierre">✊</button><button data-g="feuille" aria-label="Feuille">✋</button><button data-g="ciseaux" aria-label="Ciseaux">✌️</button>
-        </div>
-      </div>
-      <div class="readout" aria-live="polite" aria-atomic="true">
-        <div class="big" id="emo" aria-hidden="true">✋</div>
-        <div><code id="rule">4 doigts levés → feuille</code><b id="gname">Feuille</b></div>
-      </div>
-    </div>
-  </header>
+<!-- WORK -->
+<section class="sec" id="work">
+<div class="sec-l"><span class="idx">[02]</span><h2><span lang="fr">Mes<br>projets</span><span lang="en">Selected<br>work</span></h2></div>
+<div class="sec-r">
 
-  <div class="marq" aria-hidden="true"><div>
-    <span>Python</span><span>Computer vision</span><span>MediaPipe</span><span>OpenCV</span><span>Machine learning</span><span>NLP</span><span lang="fr">Éthique de l'IA</span><span lang="en">AI ethics</span><span>Test first</span>
-    <span>Python</span><span>Computer vision</span><span>MediaPipe</span><span>OpenCV</span><span>Machine learning</span><span>NLP</span><span lang="fr">Éthique de l'IA</span><span lang="en">AI ethics</span><span>Test first</span>
-  </div></div>
+<div class="p rv">
+<div>
+<h3><a href="https://github.com/diopttt678-lab/chifoumi-arbitre">Chifoumi-arbitre</a><sup>★1 · MIT</sup></h3>
+<div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe Hands</span><span>state machine</span></div>
+<p lang="fr">Pierre‑feuille‑ciseaux à la webcam. MediaPipe repère 21 points de la main, et un doigt est levé quand son bout est au‑dessus de son articulation (<code class="i">tip.y &lt; pip.y</code>). L'ordi triche parfois, puis l'avoue avec un popup.</p>
+<p lang="en">Webcam rock‑paper‑scissors. MediaPipe finds 21 hand landmarks, and a finger counts as up when its tip sits above its middle joint (<code class="i">tip.y &lt; pip.y</code>). The computer cheats some of the time, then confesses with a popup.</p>
+<div class="callout">
+<b><span lang="fr">Le bug dont je suis le plus fier</span><span lang="en">The bug I'm proudest of fixing</span></b>
+<span lang="fr"><code class="i">cv2.waitKey(1800)</code> bloquait toute la boucle du jeu pendant 1,8 s. Maintenant le popup est dessiné sur un nombre fixe d'images, et la boucle ne bloque plus.</span>
+<span lang="en"><code class="i">cv2.waitKey(1800)</code> froze the whole game loop for 1.8 s. The popup is now drawn over a fixed number of frames, so the loop never blocks.</span>
+</div>
+<div class="term">
+<div class="th"><span>$ pytest test_chifoumi.py</span><button id="run">▶ run</button></div>
+<pre id="out" role="log" aria-live="polite" aria-label="Résultat des tests / Test output"></pre>
+</div>
+</div>
+<div class="game">
+<div class="game-top"><span><span lang="fr">Essaie · sans webcam</span><span lang="en">Try it · no webcam</span></span><span id="round">Manche 0</span></div>
+<div class="arena" aria-hidden="true">
+<div><div class="hand" id="you">✊</div><div class="who"><span lang="fr">toi</span><span lang="en">you</span></div></div>
+<div class="vs">vs</div>
+<div><div class="hand" id="cpu">✊</div><div class="who">ordi</div></div>
+</div>
+<div class="verdict" id="verdict" aria-live="polite"></div>
+<div class="cheat" id="cheat"><span lang="fr">⚠ J'ai triché ! J'ai regardé ta main.</span><span lang="en">⚠ I cheated! I peeked at your hand.</span></div>
+<div class="btns">
+<button data-m="pierre"><span>✊</span>pierre</button>
+<button data-m="feuille"><span>✋</span>feuille</button>
+<button data-m="ciseaux"><span>✌️</span>ciseaux</button>
+</div>
+<div class="score">
+<div><b id="sw">0</b><small><span lang="fr">Toi</span><span lang="en">You</span></small></div>
+<div><b id="sd">0</b><small><span lang="fr">Nul</span><span lang="en">Draw</span></small></div>
+<div><b id="sl">0</b><small>Ordi</small></div>
+</div>
+<div class="slider">
+proba_triche = <span id="pv">0.30</span> · <span lang="fr">victoire attendue</span><span lang="en">expected win rate</span> <span id="wr">23.3%</span>
+<input type="range" id="p" min="0" max="1" step="0.05" value="0.3" aria-label="proba_triche">
+</div>
+<p class="fine" lang="fr">Une manche truquée est imperdable pour l'ordi : à 0,3, tu gagnes 0,7 × ⅓ ≈ 23,3 % du temps, pas 33 %.</p>
+<p class="fine" lang="en">A cheated round can't be won, so at 0.3 your win rate is 0.7 × ⅓ ≈ 23.3%, not 33%.</p>
+</div>
+</div>
 
-  <!-- IOAI -->
-  <section class="sec" id="ioai">
-    <div class="sec-l"><span class="idx">[01]</span><h2><span lang="fr">L'Olym­piade</span><span lang="en">The<br>Olympiad</span></h2></div>
-    <div class="sec-r rv">
-      <div class="olymp">
-        <div class="steps">
-          <div class="step">
-            <div class="y">2026<small><span lang="fr">AVANT</span><span lang="en">BEFORE</span></small></div>
-            <div><h4><span lang="fr">Sélectionné</span><span lang="en">Selected</span></h4>
-              <span lang="fr">Membre de l'équipe nationale du Sénégal, accompagné par les mentors de <a href="https://www.linkedin.com/company/galsen-ai/">GalsenAI</a>.</span>
-              <span lang="en">Picked for Senegal's national team, mentored by <a href="https://www.linkedin.com/company/galsen-ai/">GalsenAI</a>.</span></div>
-          </div>
-          <div class="step">
-            <div class="y">2026<small>2–8 AOÛT · AUG</small></div>
-            <div><h4>Astana, Kazakhstan</h4>
-              <span lang="fr">J'ai représenté le Sénégal à l'<a href="https://www.linkedin.com/feed/update/urn:li:activity:7494485218037501952/">IOAI 2026</a>. Pas de podium, mais beaucoup appris.</span>
-              <span lang="en">Represented Senegal at <a href="https://www.linkedin.com/feed/update/urn:li:activity:7494485218037501952/">IOAI 2026</a>. No podium, a lot learned.</span>
-              <div class="stats">
-                <div class="stat"><b>400+</b><small><span lang="fr">candidats</span><span lang="en">contestants</span></small></div>
-                <div class="stat"><b>100+</b><small><span lang="fr">pays</span><span lang="en">countries</span></small></div>
-              </div>
-            </div>
-          </div>
-          <div class="step now">
-            <div class="y">2027<small><span lang="fr">PROCHAIN</span><span lang="en">NEXT</span></small></div>
-            <div><h4>Singapour · Singapore</h4>
-              <span lang="fr">Comprendre vraiment le ML, le NLP et la vision par ordinateur, sans apprendre par cœur. Écrire le test avant le code.</span>
-              <span lang="en">Really understand ML, NLP and computer vision instead of memorising them. Write the test before the code.</span></div>
-          </div>
-        </div>
+<div class="p rv">
+<div>
+<h3>MLIA Academic OS</h3>
+<div class="tags"><span lang="fr">Prototype actif</span><span lang="en">Active prototype</span><span>Hermes Agent</span><span>Honcho memory</span><span lang="fr">modulaire · portable</span><span lang="en">modular · portable</span></div>
+<p lang="fr">Un environnement scolaire modulaire, propulsé par l'IA, qui aide un élève à planifier, comprendre ses leçons, s'entraîner et suivre ses progrès. L'IA n'y est pas un simple chatbot : des assistants spécialisés, des connaissances structurées et des méthodes issues des sciences de l'apprentissage travaillent ensemble.</p>
+<p lang="en">A modular, AI‑powered academic environment that helps a learner plan, understand lessons, practise and track progress. AI isn't just a chatbot here: specialised assistants, structured knowledge and learning‑science methods work together.</p>
+<p lang="fr"><a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a> n'est que le premier moteur. Les workflows et les formats (Markdown, JSON, YAML) restent réutilisables si le moteur change.</p>
+<p lang="en"><a href="https://github.com/NousResearch/hermes-agent">Hermes Agent</a> is only the first runtime. Workflows and data formats (Markdown, JSON, YAML) stay reusable if the runtime changes.</p>
+<div class="callout">
+<b><span lang="fr">Feuille de route · 2 / 10</span><span lang="en">Roadmap · 2 / 10</span></b>
+<div class="road"><i style="width:20%"></i></div>
+<span lang="fr">Fait : profil Hermes dédié, et les 5 premières compétences installées. Ensuite : le workflow d'anticipation des leçons, puis Obsidian et Google Agenda.</span>
+<span lang="en">Done: a dedicated Hermes profile, and the first 5 skills installed. Next: the lesson‑anticipation workflow, then Obsidian and Google Calendar.</span>
+</div>
+<p class="fine" lang="fr">Principe : afficher honnêtement ce qui est prototype, conçu ou prévu, et ne jamais publier de données personnelles.</p>
+<p class="fine" lang="en">Principle: label honestly what's prototype, designed or planned, and never publish personal data.</p>
+</div>
+<div class="caps">
+<div class="legend"><span><i class="st ok"></i><span lang="fr">installé</span><span lang="en">installed</span></span><span><i class="st wip"></i><span lang="fr">en cours</span><span lang="en">in progress</span></span><span><i class="st plan"></i><span lang="fr">prévu</span><span lang="en">planned</span></span></div>
+<div class="cap"><i class="st ok"></i><small>01</small><b><span lang="fr">Planification</span><span lang="en">Academic planning</span></b><span lang="fr">Découper les objectifs, replanifier, bilans quotidiens</span><span lang="en">Break down goals, re‑plan, daily reviews</span></div>
+<div class="cap"><i class="st wip"></i><small>02</small><b><span lang="fr">Anticiper la leçon</span><span lang="en">Lesson anticipation</span></b><span lang="fr">Prérequis, carte mentale, questions à poser en classe</span><span lang="en">Prerequisites, concept map, questions for class</span></div>
+<div class="cap"><i class="st plan"></i><small>03</small><b><span lang="fr">Tuteur par matière</span><span lang="en">Subject tutoring</span></b><span lang="fr">Explications pas à pas, raisonner plutôt que copier</span><span lang="en">Step‑by‑step, reasoning over answers</span></div>
+<div class="cap"><i class="st plan"></i><small>04</small><b><span lang="fr">Sciences de l'apprentissage</span><span lang="en">Learning science</span></b><span lang="fr">Rappel actif, répétition espacée, analyse d'erreurs</span><span lang="en">Active recall, spacing, error analysis</span></div>
+<div class="cap"><i class="st ok"></i><small>05</small><b><span lang="fr">Progression &amp; lacunes</span><span lang="en">Progress &amp; gaps</span></b><span lang="fr">Suivi par compétence, lacunes de prérequis</span><span lang="en">Skill tracking, prerequisite gaps</span></div>
+<div class="cap"><i class="st ok"></i><small>06</small><b><span lang="fr">Coach compétition</span><span lang="en">Competition coaching</span></b><span lang="fr">Jalons IOAI, prochain point de blocage</span><span lang="en">IOAI milestones, next bottleneck</span></div>
+</div>
+</div>
 
-        <aside class="ticket">
-          <small><span lang="fr">Carte d'embarquement · Olympiade internationale d'IA</span><span lang="en">Boarding pass · International Olympiad in AI</span></small>
-          <div class="route"><b>AST</b><span class="pl"></span><b>SIN</b></div>
-          <div class="route-l"><span>Astana 2026</span><span>Singapore 2027</span></div>
-          <div class="perf"></div>
-          <p lang="fr">J'ai concouru à Astana avec l'équipe du Sénégal, sans podium. Singapour, c'est pour finir ce que j'ai commencé.</p>
-          <p lang="en">I competed in Astana with Team Senegal and didn't make the podium. Singapore is about finishing what I started.</p>
-          <span class="stamp"><span lang="fr">OBJECTIF · IOAI 2027</span><span lang="en">GOAL · IOAI 2027</span></span>
-        </aside>
-      </div>
-    </div>
-  </section>
+<div class="p rv">
+<div>
+<h3><a href="https://github.com/diopttt678-lab/python-learning">Python‑learning</a><sup>17 · 49 commits</sup></h3>
+<div class="tags"><span>Exercism</span><span lang="fr">PR automatiques</span><span lang="en">auto‑synced PRs</span></div>
+<p lang="fr">Des bases solides en Python pour l'IOAI 2027. Quand je soumets une solution sur <a href="https://exercism.org">Exercism</a>, un bot ouvre une pull request ici et je la fusionne.</p>
+<p lang="en">Solid Python foundations for IOAI 2027. When I submit a solution on <a href="https://exercism.org">Exercism</a>, a bot opens a pull request here and I merge it.</p>
+</div>
+<div class="ex" id="ex"></div>
+</div>
 
-  <!-- WORK -->
-  <section class="sec" id="work">
-    <div class="sec-l"><span class="idx">[02]</span><h2><span lang="fr">Mes<br>projets</span><span lang="en">Selected<br>work</span></h2></div>
-    <div class="sec-r">
+<!-- AUTRES PROJETS · déc. 2026 -->
+<div class="more rv">
+<h4><span lang="fr">Aussi en décembre</span><span lang="en">Also this December</span></h4>
+<div class="minis">
+<a class="mini" href="https://github.com/diopttt678-lab/vigie-simulation">
+<small>JavaScript · <span lang="fr">équipe LYNAQE</span><span lang="en">LYNAQE team</span></small>
+<b>V.I.G.I.E ↗</b>
+<p lang="fr">Simulation d'un boîtier qui détecte les obstructions dans les égouts. Ultrasons, LiDAR et caméra IA se combinent pour éviter les fausses alertes.</p>
+<p lang="en">Simulation of a sensor box that detects sewer blockages. Ultrasound, LiDAR and an AI camera work together to avoid false alarms.</p>
+</a>
+<a class="mini" href="https://github.com/diopttt678-lab/agri-lynx">
+<small>Three.js · 3D · Wolof / FR</small>
+<b>AgriLynx ↗</b>
+<p lang="fr">Un champ de mil et d'arachide en 3D. Un drone repère les plantes malades et guide le cultivateur à la voix. L'arrosage suit l'humidité du sol.</p>
+<p lang="en">A 3D millet and peanut field. A drone spots sick plants and guides the farmer by voice. Watering follows soil moisture.</p>
+</a>
+<a class="mini" href="https://github.com/diopttt678-lab/m23-network-manager">
+<small>Node.js · React · MIT</small>
+<b>M23 Network ↗</b>
+<p lang="fr">Tableau de bord pour partager un forfait 4G de 100 Go à trois à l'internat : quota du jour, appareils connectés, SMS. Un mode démo marche sans modem.</p>
+<p lang="en">Dashboard to share a 100 GB 4G plan between three people at boarding school: daily quota, connected devices, SMS. A demo mode works without the modem.</p>
+</a>
+<div class="mini">
+<small>Python · RAG · Streamlit · <span lang="fr">privé</span><span lang="en">private</span></small>
+<b>MLIABOT SVT</b>
+<p lang="fr">Chatbot de SVT qui répond seulement à partir des cours du lycée, pour éviter les réponses inventées.</p>
+<p lang="en">Biology chatbot that answers only from my school lessons, so it doesn't make things up.</p>
+</div>
+</div>
+</div>
 
-      <div class="p rv">
-        <div>
-          <h3><a href="https://github.com/diopttt678-lab/chifoumi-arbitre">Chifoumi-arbitre</a><sup>★1 · MIT</sup></h3>
-          <div class="tags"><span>Python</span><span>OpenCV</span><span>MediaPipe Hands</span><span>state machine</span></div>
-          <p lang="fr">Pierre‑feuille‑ciseaux à la webcam. MediaPipe repère 21 points de la main, et un doigt est levé quand son bout est au‑dessus de son articulation (<code class="i">tip.y &lt; pip.y</code>). L'ordi triche parfois, puis l'avoue avec un popup.</p>
-          <p lang="en">Webcam rock‑paper‑scissors. MediaPipe finds 21 hand landmarks, and a finger counts as up when its tip sits above its middle joint (<code class="i">tip.y &lt; pip.y</code>). The computer cheats some of the time, then confesses with a popup.</p>
-          <div class="callout">
-            <b><span lang="fr">Le bug dont je suis le plus fier</span><span lang="en">The bug I'm proudest of fixing</span></b>
-            <span lang="fr"><code class="i">cv2.waitKey(1800)</code> bloquait toute la boucle du jeu pendant 1,8 s. Maintenant le popup est dessiné sur un nombre fixe d'images, et la boucle ne bloque plus.</span>
-            <span lang="en"><code class="i">cv2.waitKey(1800)</code> froze the whole game loop for 1.8 s. The popup is now drawn over a fixed number of frames, so the loop never blocks.</span>
-          </div>
-          <div class="term">
-            <div class="th"><span>$ pytest test_chifoumi.py</span><button id="run">▶ run</button></div>
-            <pre id="out" role="log" aria-live="polite" aria-label="Résultat des tests / Test output"></pre>
-          </div>
-        </div>
+</div>
+</section>
 
-        <div class="game">
-          <div class="game-top"><span><span lang="fr">Essaie · sans webcam</span><span lang="en">Try it · no webcam</span></span><span id="round">Manche 0</span></div>
-          <div class="arena" aria-hidden="true">
-            <div><div class="hand" id="you">✊</div><div class="who"><span lang="fr">toi</span><span lang="en">you</span></div></div>
-            <div class="vs">vs</div>
-            <div><div class="hand" id="cpu">✊</div><div class="who">ordi</div></div>
-          </div>
-          <div class="verdict" id="verdict" aria-hidden="true"></div>
-          <div class="cheat" id="cheat" aria-hidden="true"><span lang="fr">⚠ J'ai triché ! J'ai regardé ta main.</span><span lang="en">⚠ I cheated! I peeked at your hand.</span></
+<!-- SKILLS -->
+<section class="sec" id="skills">
+<div class="sec-l"><span class="idx">[03]</span><h2><span lang="fr">Boîte à outils</span><span lang="en">Toolkit</span></h2></div>
+<div class="sec-r rv">
+<div class="skills">
+<div class="sk"><h4><span lang="fr">Je construis avec</span><span lang="en">Build with</span></h4><ul><li>Python</li><li>OpenCV · MediaPipe</li><li>NumPy · pandas · Jupyter</li><li>Git · Telegram · Obsidian</li></ul></div>
+<div class="sk"><h4><span lang="fr">J'apprends</span><span lang="en">Learning</span></h4><ul>
+<li>Machine learning</li><li>NLP</li>
+<li><span lang="fr">Vision par ordinateur</span><span lang="en">Computer vision</span></li>
+<li><span lang="fr">Éthique de l'IA, comprise, pas récitée</span><span lang="en">AI ethics, understood not memorised</span></li></ul></div>
+<div class="sk"><h4><span lang="fr">Ma méthode</span><span lang="en">Method</span></h4><ul>
+<li><span lang="fr">Petites étapes concrètes</span><span lang="en">Small concrete steps</span></li>
+<li><span lang="fr">Le test avant le code</span><span lang="en">Tests before code</span></li>
+<li><span lang="fr">Visuels, flashcards, exercices</span><span lang="en">Visuals, flashcards, exercises</span></li>
+<li><span lang="fr">Fort dans toutes les matières S2</span><span lang="en">Strong in every S2 subject</span></li></ul></div>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<h2><span lang="fr">Dis<br></span><span lang="en">Say<br></span><span>salut.</span></h2>
+<div class="cl">
+<a href="mailto:diopt3878@gmail.com">Email <small>diopt3878@gmail.com ↗</small></a>
+<a href="https://www.linkedin.com/in/talla-diop-7098bb291/">LinkedIn <small>talla-diop ↗</small></a>
+<a href="https://github.com/diopttt678-lab">GitHub <small>diopttt678-lab ↗</small></a>
+</div>
+</section>
+<div class="foot">
+<span lang="fr">Ouvert aux mentors, partenaires d'étude et équipes de hackathon</span>
+<span lang="en">Open to mentors, study partners &amp; hackathon teams</span>
+<span lang="fr">Sénégal → Singapour</span><span lang="en">Senegal → Singapore</span>
+</div>
+</div>
+
+<script>
+let LANG="fr";
+const T={
+fr:{none:"aucun geste",up:" doigt(s) levé(s)",pierre:"0 doigt levé → pierre",feuille:"4 doigts levés → feuille",ciseaux:"index + majeur → ciseaux",inc:"Inconnu",det:"MAIN · ",unclear:"MAIN · geste flou",pick:"Choisis un coup",draw:"Égalité",win:"Tu gagnes ! 🎉",lose:"L'ordi gagne",press:"appuie sur run pour lancer les tests",collect:"collecte ... 5 tests",passed:"===== 5 réussis =====",nocam:"pas besoin de webcam",round:"Manche "},
+en:{none:"no gesture",up:" finger(s) up",pierre:"0 fingers up → pierre",feuille:"4 fingers up → feuille",ciseaux:"index + middle → ciseaux",inc:"Unknown",det:"HAND · ",unclear:"HAND · gesture unclear",pick:"Pick a move",draw:"Draw",win:"You win! 🎉",lose:"Ordi wins",press:"press run to execute the suite",collect:"collecting ... 5 items",passed:"===== 5 passed =====",nocam:"no webcam needed",round:"Round "}
+};
+const $=id=>document.getElementById(id);
+const hooks=[];
+
+/* langue FR / EN */
+document.querySelectorAll(".lang button").forEach(b=>b.addEventListener("click",()=>{
+  LANG=b.dataset.l;document.body.dataset.lang=LANG;document.documentElement.lang=LANG;
+  document.querySelectorAll(".lang button").forEach(x=>{const on=x===b;x.classList.toggle("on",on);x.setAttribute("aria-pressed",on)});
+  hooks.forEach(f=>f());
+}));
+
+/* photo : si photo.jpg ne charge pas, on affiche les initiales */
+(function(){
+  const img=$("pic"),mono=$("mono");
+  const fail=()=>{img.hidden=true;mono.hidden=false};
+  img.addEventListener("error",fail);
+  if(img.complete&&!img.naturalWidth)fail();
+})();
+
+/* labo main */
+(function(){
+  const svg=$("handsvg"),NS="http://www.w3.org/2000/svg";
+  // index, majeur, annulaire, auriculaire (le pouce est ignoré, comme dans chifoumi-arbitre)
+  const F=[{x:80,len:112},{x:120,len:126},{x:160,len:116},{x:200,len:94}];
+  const up=[true,true,true,true];
+  const palmY=160,W=30,FOLD=46,STROKE={fill:"#fff",stroke:"#0d0f1a","stroke-width":3};
+  const el=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e};
+  const fg=el("g",{});svg.appendChild(fg);
+  const tb={x:66,y:262},tLen=86,ang=-40*Math.PI/180;
+  svg.appendChild(el("rect",Object.assign({x:tb.x-W/2,y:tb.y-tLen,width:W,height:tLen,rx:15,transform:"rotate(-40 "+tb.x+" "+tb.y+")"},STROKE)));
+  svg.appendChild(el("rect",Object.assign({x:60,y:palmY,width:160,height:120,rx:34},STROKE)));
+  const fingers=F.map((f,i)=>{
+    const g=el("g",{class:"finger",role:"button",tabindex:"0"});
+    const hit=el("rect",{x:f.x-20,y:20,width:40,height:palmY,fill:"transparent"});
+    const r=el("rect",Object.assign({class:"f",x:f.x-W/2,y:0,width:W,height:0,rx:15},STROKE));
+    g.appendChild(hit);g.appendChild(r);fg.appendChild(g);
+    const toggle=()=>{up[i]=!up[i];render()};
+    g.addEventListener("click",toggle);
+    g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();toggle()}});
+    return r;
+  });
+  const bonesG=el("g",{style:"pointer-events:none"}),lmG=el("g",{style:"pointer-events:none"});
+  svg.appendChild(bonesG);svg.appendChild(lmG);
+  const wrist={x:140,y:274};
+  const tip={x:tb.x+tLen*Math.sin(ang),y:tb.y-tLen*Math.cos(ang)};
+  function render(){
+    bonesG.innerHTML="";lmG.innerHTML="";
+    const pts=[wrist];
+    let d="M"+wrist.x+" "+wrist.y;
+    [.1,.4,.7,.92].forEach(t=>{const p={x:tb.x+(tip.x-tb.x)*t,y:tb.y+(tip.y-tb.y)*t};d+=" L"+p.x+" "+p.y;pts.push(p)});
+    bonesG.appendChild(el("path",{class:"bone",d}));
+    F.forEach((f,i)=>{
+      const len=up[i]?f.len:FOLD,r=fingers[i];
+      r.setAttribute("height",len);r.setAttribute("y",palmY-len+14);
+      const mcp=palmY+6,top=palmY-len+28,js=[mcp,mcp-(mcp-top)*.4,mcp-(mcp-top)*.72,top];
+      let dd="M"+wrist.x+" "+wrist.y;js.forEach(y=>dd+=" L"+f.x+" "+y);
+      bonesG.appendChild(el("path",{class:"bone",d:dd}));js.forEach(y=>pts.push({x:f.x,y}));
+    });
+    pts.forEach(p=>lmG.appendChild(el("circle",{class:"lm",cx:p.x,cy:p.y,r:4.5})));
+    classify();
+  }
+  const P={pierre:[0,0,0,0],feuille:[1,1,1,1],ciseaux:[1,1,0,0]};
+  document.querySelectorAll(".presets button").forEach(b=>b.addEventListener("click",()=>{P[b.dataset.g].forEach((v,i)=>up[i]=!!v);render()}));
+  function classify(){
+    const t=T[LANG],n=up.filter(Boolean).length;
+    let e="❓",name=t.inc,rule=n+t.up+" → "+t.none;
+    if(n===0){e="✊";name="Pierre";rule=t.pierre}
+    else if(n===4){e="✋";name="Feuille";rule=t.feuille}
+    else if(n===2&&up[0]&&up[1]){e="✌️";name="Ciseaux";rule=t.ciseaux}
+    $("emo").textContent=e;$("gname").textContent=name;$("rule").textContent=rule;
+    $("det").textContent=name===t.inc?t.unclear:t.det+name.toUpperCase();
+  }
+  render();hooks.push(classify);
+})();
+
+/* jeu */
+(function(){
+  const E={pierre:"✊",feuille:"✋",ciseaux:"✌️"};
+  const beats={pierre:"ciseaux",feuille:"pierre",ciseaux:"feuille"};
+  const counter={pierre:"feuille",feuille:"ciseaux",ciseaux:"pierre"};
+  const moves=Object.keys(E);let w=0,d=0,l=0,r=0,busy=false,last="pick";
+  const p=$("p");
+  function upd(){const v=+p.value;$("pv").textContent=v.toFixed(2);$("wr").textContent=((1-v)/3*100).toFixed(1)+"%"}
+  function txt(){$("verdict").textContent=T[LANG][last]||last;$("round").textContent=T[LANG].round+r}
+  p.addEventListener("input",upd);upd();txt();hooks.push(txt);
+  document.querySelectorAll(".btns button").forEach(b=>b.addEventListener("click",()=>{
+    if(busy)return;busy=true;const you=b.dataset.m;
+    $("cheat").classList.remove("on");$("you").textContent="✊";$("cpu").textContent="✊";
+    ["you","cpu"].forEach(i=>{$(i).classList.remove("shake");void $(i).offsetWidth;$(i).classList.add("shake")});
+    let n=3;last="3…";txt();
+    const t=setInterval(()=>{
+      n--;if(n>0){last=n+"…";txt();return}
+      clearInterval(t);
+      const cheated=Math.random()<+p.value;
+      const cpu=cheated?counter[you]:moves[Math.floor(Math.random()*3)];
+      $("you").textContent=E[you];$("cpu").textContent=E[cpu];
+      if(you===cpu){d++;last="draw"}else if(beats[you]===cpu){w++;last="win"}else{l++;last="lose"}
+      if(cheated)$("cheat").classList.add("on");
+      r++;txt();$("sw").textContent=w;$("sd").textContent=d;$("sl").textContent=l;busy=false;
+    },260);
+  }));
+})();
+
+/* terminal pytest */
+(function(){
+  const out=$("out"),btn=$("run");let state="idle";
+  const tests=["test_neuf_affrontements","test_triche_totale_fait_toujours_gagner_lordi","test_sans_triche_jamais_signalee","test_taux_de_victoire_a_30_pourcent","test_gestures"];
+  const idle=()=>{if(state==="idle")out.innerHTML='<span class="dim">'+T[LANG].press+'</span>'};
+  idle();hooks.push(idle);
+  btn.addEventListener("click",()=>{
+    state="run";btn.disabled=true;out.innerHTML='<span class="dim">'+T[LANG].collect+'</span>\n';
+    tests.forEach((t,i)=>setTimeout(()=>{
+      out.innerHTML+=t+' <span class="ok">PASSED</span>\n';
+      if(i===tests.length-1){out.innerHTML+='\n<span class="ok">'+T[LANG].passed+'</span>\n<span class="dim">'+T[LANG].nocam+'</span>';btn.disabled=false}
+    },320*(i+1)));
+  });
+})();
+
+/* exercices Python */
+(function(){
+  const X=[["hello-world","premiers pas","first steps"],["guidos-gorgeous-lasagna","fonctions","functions"],["ghost-gobble-arcade-game","booléens","booleans"],["meltdown-mitigation","conditions","conditionals"],["currency-exchange","nombres","numbers"],["little-sisters-vocab","chaînes","strings"],["leap","conditions","conditionals"],["grains","puissances","powers"],["raindrops","chaînes","strings"],["armstrong-numbers","nombres","numbers"],["collatz-conjecture","boucles","loops"],["triangle","logique","logic"],["bob","chaînes","strings"],["pangram","ensembles","sets"],["isogram","ensembles","sets"],["isbn-verifier","validation","validation"],["pig-latin","chaînes","strings"]];
+  $("ex").innerHTML=X.map(x=>'<div>'+x[0]+'<span lang="fr">'+x[1]+'</span><span lang="en">'+x[2]+'</span></div>').join("");
+})();
+
+/* barre de progression + animation de l'emoji */
+(function(){
+  const bar=$("prog");
+  const onScroll=()=>{const h=document.documentElement;const m=h.scrollHeight-h.clientHeight;bar.style.width=(m>0?h.scrollTop/m*100:0)+"%"};
+  addEventListener("scroll",onScroll,{passive:true});onScroll();
+  const big=$("emo");let prev=big.textContent;
+  new MutationObserver(()=>{if(big.textContent!==prev){prev=big.textContent;big.classList.remove("pop");void big.offsetWidth;big.classList.add("pop")}}).observe(big,{childList:true,characterData:true,subtree:true});
+})();
+
+/* apparition au scroll */
+(function(){
+  const items=document.querySelectorAll(".rv");
+  if(!("IntersectionObserver" in window)){items.forEach(x=>x.classList.add("in"));return}
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+  items.forEach(x=>io.observe(x));
+})();
+</script>
+</body>
+</html>
